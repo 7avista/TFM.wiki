@@ -51,6 +51,7 @@ Y <- as.factor(metadata$condition)
 X <- t(as.matrix(norm))
 
 set.seed(121)
+
 resultats <- plsDAres(variables=X, group=Y, validation = NULL, learn = NULL, test = NULL, tol = 0.01, nperm = 50, refinment = TRUE, vip = 1.0)
 
 #### 
