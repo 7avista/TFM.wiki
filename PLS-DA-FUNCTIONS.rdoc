@@ -41,7 +41,7 @@ library(lattice)
 # VIP-based variables, by randomly reassigning class labels at each individual and further performing PLS-DA on the new randomized data sets.
 
 
-plsDAres <- function(variables, group, validation = NULL, learn = NULL, test = NULL, tol = 0.001, nperm = 400, refinment = FALSE, vip = 1.2 ){
+plsDAres <- function(variables, group, validation = NULL, learn = NULL, test = NULL, tol = 0.001, nperm = 1000, refinment = FALSE, vip = 1.0 ){
 
 	# Auxiliar data containing variable names and numeric ID per variable
 	dataVariables <- data.frame( variable = colnames(variables), id = c(1:dim(variables)[2]))
